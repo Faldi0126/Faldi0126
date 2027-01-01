@@ -11,7 +11,7 @@
 <br>
 
 <div>
-### Featured App
+## Featured App
 
 **[Stubby: Life & Chore Reminder](https://stubby.faldi.work/)** — A life and chore reminder app for iPhone, iPad, and Android with a cute cat companion.
 - **Repeats from completion:** flexible chores (bed sheets, AC filters, plants, toothbrushes) count from the day you finish; bills and rent lock to fixed calendar dates.
