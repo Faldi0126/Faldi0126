@@ -9,6 +9,7 @@
 </div>
 
 <br>
+
 ## Featured App
 
 **[Stubby: Life & Chore Reminder](https://stubby.faldi.work/)** — A life and chore reminder app for iPhone, iPad, and Android with a cute cat companion.
